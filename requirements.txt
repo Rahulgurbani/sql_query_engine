@@ -1,0 +1,25 @@
+# SQL parsing (CORE)
+sqlglot==23.0.5
+
+# Database + schema introspection
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+
+# Graph-based join inference
+networkx==3.3
+
+# Validation
+pydantic==2.7.4
+
+# Supabase execution
+supabase==2.4.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Logging
+loguru==0.7.2
+
+# Testing
+pytest==8.2.2
+pytest-mock==3.14.0
